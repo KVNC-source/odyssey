@@ -1,0 +1,230 @@
+export interface JournalEntry {
+  id: string;
+  title: string;
+  date: string;
+  author: string;
+  body: string[];
+  seal?: string;
+}
+
+export const journalEntries: JournalEntry[] = [
+  {
+    id: "the-meaning-of-home",
+    title: "On the Meaning of Home",
+    date: "Recorded by an Anonymous Palace Scribe",
+    author:
+      "set down in the Hall of Olive Kings, long after the telling had become legend",
+    body: [
+      "Ask a sailor what home is, and he will point at the sea and describe a shore. Ask a soldier, and he will name a gate, a hearth, a bed he has not seen in years. Both are wrong in the same small way, and both are right enough to keep walking.",
+      "A house can be burned. A city can fall to fire and rumor in a single night, and its walls will not remember who once stood inside them. What does not burn, what the sea cannot carry off no matter how far it drags a man, is the shape of a person waiting, unmoved, in a doorway that has not changed.",
+      "The palace of Ithaca stood twenty years without its king, yet its heart never truly emptied. Not because marble remembers footsteps, but because someone within its walls continued to believe that a return was still possible.",
+      "I used to think home was simply a place a person found at the end of a long journey. Now I think it is something quieter. Sometimes, without asking for it or even realizing it, another person changes the way you see the world. They become the thought you return to in quiet moments, the measure by which ordinary days begin to feel meaningful. Whether they ever become yours is not yours alone to decide. But the journey is never quite the same after meeting them.",
+      "Home is not a place. Home is the person who still waits.",
+    ],
+    seal: "marble",
+  },
+  {
+    id: "the-sea-between-two-hearts",
+    title: "On the Sea Between Two Hearts",
+    date: "Recovered from the Temple Library",
+    author: "a fragment, translator unknown, ink faded past certainty",
+    body: [
+      "The sea does not choose sides. It carried Odysseus toward Troy with the same indifference it later used to keep him from Ithaca, and it would have drowned him without noticing had the gods not intervened, and without regret had they not.",
+      "There is a particular cruelty in a distance that can be crossed. A mountain cannot be moved, and so it can be mourned cleanly. But a sea can always, in principle, be sailed, and so every night apart becomes a night in which someone might have tried harder, sailed faster, prayed better.",
+      "Penelope did not have the comfort of an impossible distance. She had only an ocean, vast and changeable, that returned other women's husbands, other mothers' sons, and never once returned proof that hers still lived.",
+      "What grew between them in those years was not correspondence. No bird carried word from his rafts, no letter reached her loom. What grew was a kind of shared discipline, practiced on opposite shores, by two people who did not know the other still kept it.",
+      "They say love is measured by the moments two hearts share. Perhaps it is. But I have come to believe it is measured just as much by the moments they cannot. It is built in silence, in the quiet that asks for nothing in return, in the distance that changes nothing worth keeping, and in the choice to care even when there is nothing left to hold except hope. For sometimes, the truest measure of the heart is not how tightly it can hold on, but how gently it refuses to let go, even when tomorrow remains unwritten.",
+      "The sea cannot drown every promise.",
+    ],
+    seal: "trident",
+  },
+  {
+    id: "poseidon-lord-of-the-restless-sea",
+    title: "On Poseidon, Lord of the Restless Sea",
+    date: "Translated from an Earlier Scroll",
+    author: "recorded in the hand of a palace scribe",
+    body: [
+      "Of all the powers that stood between the king and his home, none was patient in quite the way this one was patient. Athena was patient as winter is patient, certain of its spring. Poseidon was patient as anger is patient, content to wait a decade for a single insult to be answered in full.",
+      "He is rarely seen in the tellings. He does not need to be. His presence is the storm that rises from a clear sky, the current that turns a raft in circles for nine days, the particular bad luck that finds one ship among a hundred.",
+      "It is easy to believe that the sea was driven by hatred. But hatred is too impatient for a voyage that lasted twenty years. Poseidon's cruelty was quieter than wrath. It was the endless insistence that every wave could become another reason to turn back, another reminder that some shores are not easily reclaimed.",
+      "Yet even the sea, for all its vastness, cannot stretch forever. Every tide, no matter how relentless, must one day surrender itself to land. Loving you has felt much the same. It has never been about how easy the journey is, but about how naturally my heart keeps finding its way back to you. Like every ship that searched for Ithaca beneath unfamiliar stars, I have found that no distance, no passing season, and no restless sea has ever changed where my heart longs to return.",
+      "Distance is a kind of god, but it is not the strongest one.",
+    ],
+    seal: "trident",
+  },
+  {
+    id: "the-weight-of-twenty-winters",
+    title: "On the Weight of Twenty Winters",
+    date: "Preserved in the Hall of Olive Kings",
+    author:
+      "set down by an unnamed hand, some years after the mourning had ended",
+    body: [
+      "A year is easy to survive. Anyone can hold their breath for a year, counting seasons like stairs, certain the top is close.",
+      "It is the second year that tests a person, and the fifth that breaks most of them quietly, without anyone marking the exact day it happened. By the tenth, the counting itself becomes a kind of faith, practiced less because one still believes and more because stopping would be its own small death.",
+      "Penelope counted twenty. Not twenty days of drama, not twenty battles sung by poets, but twenty ordinary winters, each arriving the same way the last one had, each leaving behind the same slow ache that the next winter would have to answer for.",
+      "There is no glory in this kind of endurance. No song is written for the woman who simply did not stop setting a second plate at the table, year after year, for a man who might never again eat from it.",
+      "But glory was never the point. The point was never the songs that would one day be sung, nor the kingdom that would finally be restored. It was that after every winter that taught the heart to endure, there remained one quiet hope that refused to fade. That somewhere beyond the sea, every step taken was still leading toward the person who had quietly become home.",
+      "Some journeys end only when the heart believes them over.",
+    ],
+    seal: "wax",
+  },
+  {
+    id: "the-loom",
+    title: "On the Weaving of Laertes' Shroud",
+    date: "Copied from the Royal Archives of Ithaca",
+    author: "recorded in the hand of a palace scribe",
+    body: [
+      "She told them she was weaving a shroud for old Laertes, her husband's father, and that no queen of Ithaca could in decency remarry while so great a man might one day need a burial cloth he did not have. It was, on its surface, an act of piety. Beneath the surface, it was the longest lie ever told with thread.",
+      "By day, in full view of the hall, she wove. The suitors watched the cloth grow, an inch here, a hand's width there, and mistook its slowness for devotion to an old man's memory rather than devotion to a young man's return.",
+      "By night, behind a barred door and a single lamp, she pulled the day's work apart, thread by thread, until the loom held nothing again but the promise of a beginning. Three years the shroud grew toward a finished edge it was never permitted to reach.",
+      "There is a quiet kind of courage in remaining true to what the heart has already chosen. It asks for no witness and seeks no praise. Day after day, Penelope returned to the loom, not because she was incapable of standing without Odysseus, but because she refused to let others decide the meaning of her own heart.",
+      "The suitors believed the loom was only thread and cloth. They never understood that its true strength was not in the weaving, but in the choice behind it. Every thread declared that her life belonged to her, and so did her love. Neither kingdoms, nor pressure, nor the passing of years could persuade her to surrender either before she was ready.",
+      "Some victories are won by never finishing.",
+    ],
+    seal: "olive",
+  },
+  {
+    id: "the-olive-tree-beneath-the-chamber",
+    title: "On the Olive Tree Beneath the Chamber",
+    date: "Recovered from the Temple Library",
+    author: "a marginal note, added by a later, unnamed reader",
+    body: [
+      "Before the bed, before the chamber, before the palace itself was raised around it, there stood an olive tree whose roots had already claimed the earth long before any promise was spoken. It grew quietly, asking nothing of those who passed beneath its branches except the patience to let it become what time intended.",
+      "When Odysseus built the chamber, he did not cut the tree away. He built around it instead, allowing something living to remain at the very heart of what he would one day call home. Some things are too precious to reshape for convenience. They are meant to be protected, not possessed.",
+      "The olive tree does not hurry toward its fullness. Seasons pass before it offers fruit, and years before its strength is truly known. Athena favored the olive not for its beauty alone, but for what it teaches. The deepest things in this world are rarely the quickest to grow.",
+      "Perhaps the finest bonds are no different. They are not held together by grand declarations, but by quiet moments gathered over time. They ask for patience instead of certainty, understanding instead of expectation, and the willingness to let another person remain wholly themselves while still becoming someone precious to your heart.",
+      "Roots remember what years cannot erase.",
+    ],
+    seal: "olive",
+  },
+  {
+    id: "lamps-left-burning",
+    title: "On Lamps Left Burning",
+    date: "Recorded by an Anonymous Palace Scribe",
+    author: "set down beside the hearth accounts, in an unrelated hand",
+    body: [
+      "The palace stewards kept careful record of oil, grain, and every small expense required to keep a kingdom alive. Yet no ledger could ever explain why one lamp, set high within the queen's chamber, was never allowed to fade. Night after night, through every passing season, its flame endured as faithfully as the heart that tended it.",
+      "A lamp left burning for a traveler expected by week's end is simple hospitality. A lamp kept alive through years of silence becomes something else entirely. It becomes a quiet promise that not every absence deserves to become a farewell.",
+      "Hestia asks for neither monuments nor grand temples. She is found wherever a fire is lovingly kept, wherever warmth is offered without condition, and wherever a place remains ready for someone who may never know it was prepared for them. The gentlest forms of love are often the ones that ask for the least recognition.",
+      "I have often wondered whether love resembles that lamp more than anything else. Not because it waits for certainty, but because it chooses to keep giving light without asking whether anyone is watching. Some people enter your life so quietly that, before you realize it, they have become the reason you continue tending the flame.",
+      "Perhaps hope is nothing more than a light we choose to protect, even when the night gives us every reason to let it fade.",
+    ],
+    seal: "torch",
+  },
+  {
+    id: "the-silence-before-dawn",
+    title: "On the Silence Before Dawn",
+    date: "Translated from an Earlier Scroll",
+    author: "recorded in the hand of a palace scribe, from an older telling",
+    body: [
+      "The hardest hour is not the loud one. It is not the hour filled with voices, laughter, or the distractions of the day. The hardest hour arrives just before dawn, when the world grows still and the heart is left alone with every thought it managed to outrun before the silence found it.",
+      "It is in that quiet that hope is tested most honestly. Not when others can encourage it, but when no answer comes, no certainty appears, and tomorrow remains as unreadable as the sea beneath a moonless sky. Every dawn asks the same question. Will you carry hope for one more day?",
+      "Perhaps that is why Penelope's nights mattered more than her days. The loom could occupy her hands beneath the sun, but only the darkness knew what it cost to continue believing. Some of the strongest hearts are never recognized because their greatest battles are fought where no one else is present to witness them.",
+      "I think love is often like that. It is not always found in the words we speak or the moments we share, but in the quiet places no one else can see. In the thoughts that return without invitation, in the prayers whispered without expectation, and in the quiet decision to care for someone, again and again, simply because the heart has never learned another way.",
+      "Some hopes are carried so quietly that only the dawn ever knows they existed.",
+    ],
+    seal: "owl",
+  },
+  {
+    id: "athena-who-walks-beside-the-patient",
+    title: "On Athena, Who Walks Beside the Patient",
+    date: "Preserved in the Hall of Olive Kings",
+    author: "a fragment, translator unknown",
+    body: [
+      "Athena has never been the goddess of easy endings. She does not still the sea with a single gesture, nor does she ask the stars to rewrite a mortal's fate. Her gifts are quieter than miracles. They arrive as courage when the heart begins to falter, as clarity when every path appears uncertain, and as the gentle reminder to take one more step when standing still would be easier.",
+      "She walked beside Odysseus not by carrying him home, but by teaching him how to keep searching for it. She stood beside Penelope in much the same way, not by lifting the weight of her waiting, but by giving her the wisdom to bear it with grace. Even the greatest of journeys are not won by strength alone, but by the quiet choices made each day along the way.",
+      "The owl sees because it has learned to trust the smallest light. Perhaps wisdom is no different. It does not promise answers to every question or certainty for every tomorrow. It simply teaches the heart to keep its eyes open, even when the night feels endless.",
+      "I often wonder if Athena's greatest lesson was never about kings or queens, but about love itself. To love someone is not to demand that the road become easier. It is to keep choosing kindness over fear, patience over certainty, and hope over surrender, trusting that every step taken with an honest heart is never truly wasted.",
+      "Wisdom is not knowing how every story ends. It is finding the courage to keep writing yours with an open heart.",
+    ],
+    seal: "owl",
+  },
+  {
+    id: "argos",
+    title: "On Argos, Who Waited Too",
+    date: "Copied from the Royal Archives of Ithaca",
+    author: "recorded in the hand of a palace scribe",
+    body: [
+      "Not every faithful heart in Ithaca belonged to a king or a queen. Beyond the palace gates, where dust gathered more quickly than memory, lay Argos, the old hound who had spent twenty years waiting for footsteps that never came. Age had stolen his strength, but not the part of him that remembered.",
+      "When Odysseus returned disguised as a beggar, the people who had once sworn their loyalty failed to recognize him. Yet Argos needed neither name nor proof. A single scent, a single familiar presence, was enough. The heart, it seems, remembers long after the eyes have begun to doubt.",
+      "Odysseus dared not call to him. There are moments when love must remain silent because speaking it aloud would cost too much. So he carried his grief quietly, allowing only a tear to betray what his voice never could.",
+      "I have often wondered whether love is much like Argos. It does not ask where you have been, why the years have changed you, or whether the road was longer than it should have been. It simply recognizes the person who has come to matter, even after time has altered everything else.",
+      "Perhaps that is why this story has endured for centuries. Because beneath the kings, the gods, and the wars, it reminds us that the deepest forms of love do not demand explanations. They simply remain, waiting for the moment the heart recognizes its home once more.",
+      "Some hearts remember long before words ever can.",
+    ],
+    seal: "laurel",
+  },
+  {
+    id: "those-who-return-changed",
+    title: "On Those Who Return Changed",
+    date: "Recorded by an Anonymous Palace Scribe",
+    author:
+      "written some years after the king's death, by one who remembered his face",
+    body: [
+      "No one journeys through life unchanged, and it is a quiet foolishness to expect otherwise. Time reshapes every soul it touches. Joy softens some edges, sorrow deepens others, and every season leaves behind something that was not there before.",
+      "Odysseus did not return to Ithaca as the man who first sailed from its shores. The sea had taken from him certainty, pride, and the simple belief that strength alone could overcome every trial. In their place, it left patience, humility, and the understanding that the longest journeys are endured one faithful step at a time.",
+      "Perhaps love asks for the same courage. Not to preserve another person exactly as we first knew them, but to welcome every version of them that time gently brings into being. To admire who they are becoming just as deeply as who they once were.",
+      "I sometimes wonder if the truest form of love is not found in holding on to a memory, but in choosing, again and again, to see someone with new eyes while cherishing the reasons you first cared for them. It is a quiet promise that says, 'Whoever you become, I hope I never stop discovering the person you are.'",
+      "The greatest homecomings are not measured by the miles crossed, but by the heart's willingness to keep choosing the same person through every season of change.",
+    ],
+    seal: "laurel",
+  },
+  {
+    id: "the-names-the-sea-cannot-wash-away",
+    title: "On the Names the Sea Cannot Wash Away",
+    date: "Recovered from the Temple Library",
+    author: "translated from an earlier scroll, condition poor",
+    body: [
+      "Time has a quiet way of changing everything it touches. Faces grow older, voices become distant memories, and even the clearest moments begin to soften around their edges. The years ask us, little by little, to forget what once felt impossible to lose.",
+      "Yet there are names the heart refuses to surrender. Not because they are spoken loudly, nor because the world insists they be remembered, but because they have become woven into the quiet rhythm of everyday life. Some names stop being words. They become prayers, carried gently through ordinary moments without anyone else ever noticing.",
+      "Penelope spoke Odysseus's name not to convince the world that he would return, but because love does not always need certainty to remain faithful to itself. Sometimes remembering is an act of hope all its own, one that asks for nothing except the courage to keep remembering.",
+      "I have come to believe that the people who truly change us leave something greater than memories behind. They leave their names resting quietly within us, returning in unexpected moments, reminding us that even the gentlest encounters can alter the course of a heart forever.",
+      "Some names become a place the heart quietly returns to.",
+    ],
+    seal: "constellation",
+  },
+  {
+    id: "the-bed",
+    title: "On the Bed Rooted Like a Tree",
+    date: "Copied from the Royal Archives of Ithaca",
+    author: "recorded in the hand of a palace scribe",
+    body: [
+      "Twenty years is long enough for memory to become uncertain. Faces change, voices soften, and even the heart begins to wonder whether it has remembered too perfectly. So when the stranger stood before her, Penelope did not mistake caution for a lack of love. She understood that the deepest truths deserve to be recognized, not merely believed.",
+      "She spoke of moving the marriage bed as though it were nothing more than carved wood. Yet what she truly tested was not his strength, but his memory. Some things can be copied by clever hands, but the quiet truths shared between two hearts belong to no one else.",
+      "The bed had never been separate from the earth beneath it. Odysseus had shaped it around the living trunk of an olive tree, allowing its roots to remain where they had always been. It stood not because it resisted being moved, but because it had become part of something far greater than itself. Athena's olive had taught them that what grows with patience cannot be remade overnight.",
+      "I have often wondered whether every meaningful bond is built in much the same way. Not through grand moments remembered by everyone, but through countless quiet ones remembered only by two people. A conversation no one else heard. A shared laugh no one else understood. Small things that, over time, sink their roots so deeply into the heart that they quietly become part of who we are.",
+      "The deepest bonds are not made in a single moment. They are grown, patiently, until they become impossible to uproot.",
+    ],
+    seal: "wax",
+  },
+  {
+    id: "the-stars-above-ithaca",
+    title: "On the Stars Above Ithaca",
+    date: "Translated from an Earlier Scroll",
+    author:
+      "set down by a scribe who claimed to have heard it from his grandmother",
+    body: [
+      "On clear nights, Penelope would look beyond the palace walls and lift her eyes to the same stars that watched over the endless sea. She could not know where Odysseus wandered, nor whether he looked upon that very sky. Yet there was comfort in believing that something beautiful remained unchanged, even when everything else had.",
+      "The stars never shortened the distance between them. They offered no promises, no answers, and no certainty that tomorrow would be kinder than yesterday. Even so, they reminded her that some things are shared without needing to be held. The heavens belonged to them both, no matter how far apart the sea had carried their lives.",
+      "I have often found myself thinking of those same stars. There is something quietly comforting about knowing that two people can stand beneath the same night, each carrying their own hopes, their own fears, and their own dreams, while the heavens ask nothing of either except to keep looking up.",
+      "Perhaps that is why the stars have guided travelers for as long as stories have been told. Not because they reveal every destination, but because they remind us that even the longest journey is made beneath the same sky. Sometimes, that is enough to keep the heart moving forward.",
+      "The same stars have always watched over every heart learning how to love.",
+    ],
+    seal: "constellation",
+  },
+  {
+    id: "the-last-harbor",
+    title: "On the Last Harbor",
+    date: "Preserved in the Hall of Olive Kings",
+    author: "the final page of this collection, hand unknown",
+    body: [
+      "Every telling of Odysseus speaks of the harbors he departed, the islands that tempted him to remain, and the seas that tried to claim him. It is easy to mistake the journey for a collection of places, as though the miles themselves were the story.",
+      "Yet no sailor crosses an ocean for the sea alone. Every voyage begins with a destination already held quietly within the heart. Ithaca was never only an island. It was the reason every storm was endured and every horizon was worth chasing.",
+      "Perhaps that is why this story has survived for so many centuries. Not because of monsters overcome or kingdoms reclaimed, but because it reminds us that some people quietly become the direction by which we navigate the rest of our lives. They change the meaning of every road that follows, simply by existing.",
+      "The gods may command the winds, the tides, and the stars above, but they cannot choose what a heart calls home. That choice belongs to us alone, and once it is made, even the longest voyage begins to carry a different meaning.",
+      "If there is one lesson I have carried from the shores of Ithaca, it is this. The greatest journeys are not the ones that lead us across the world. They are the ones that lead us toward the people who quietly change who we become.",
+      "Some people become our Ithaca long before we realize we have begun the voyage.",
+    ],
+    seal: "marble",
+  },
+];
