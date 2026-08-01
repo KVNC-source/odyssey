@@ -29,7 +29,8 @@ export default function Hero() {
       <div
         className="absolute left-1/2 top-[16%] h-24 w-24 -translate-x-1/2 rounded-full bg-moon-silver/90 blur-[1px]"
         style={{
-          boxShadow: "0 0 90px 30px rgba(191,199,213,0.35), 0 0 200px 90px rgba(191,199,213,0.12)",
+          boxShadow:
+            "0 0 90px 30px rgba(191,199,213,0.35), 0 0 200px 90px rgba(191,199,213,0.12)",
           animation: reduced ? "none" : "moon-glow 6s ease-in-out infinite",
         }}
         aria-hidden
@@ -41,7 +42,9 @@ export default function Hero() {
 
       <div
         className="absolute inset-x-0 top-[18%] h-40 opacity-40"
-        style={{ animation: reduced ? "none" : "cloud-drift 40s ease-in-out infinite" }}
+        style={{
+          animation: reduced ? "none" : "cloud-drift 40s ease-in-out infinite",
+        }}
         aria-hidden
       >
         <div className="absolute left-[8%] h-10 w-56 rounded-full bg-moon-silver/10 blur-2xl" />
@@ -54,7 +57,8 @@ export default function Hero() {
       <div
         className="absolute inset-x-0 bottom-[13%] h-16 opacity-50"
         style={{
-          background: "linear-gradient(180deg, transparent, rgba(191,199,213,0.15))",
+          background:
+            "linear-gradient(180deg, transparent, rgba(191,199,213,0.15))",
           animation: reduced ? "none" : "fog-drift 22s ease-in-out infinite",
           filter: "blur(6px)",
         }}
@@ -73,10 +77,12 @@ export default function Hero() {
         <p className="font-serif mt-8 max-w-xl text-xl leading-relaxed text-moon-silver italic sm:text-2xl">
           Not every voyage seeks a kingdom.
           <br />
-          Some seek only the one still waiting.
+          Some seek only the one they yearn for in their heart.
         </p>
         <MeanderDivider className="my-10" />
-        <BronzeButton onClick={() => scrollToTarget("#lovers")}>Begin the Journey</BronzeButton>
+        <BronzeButton onClick={() => scrollToTarget("#lovers")}>
+          Begin the Journey
+        </BronzeButton>
       </div>
 
       <button
@@ -84,7 +90,9 @@ export default function Hero() {
         onClick={() => scrollToTarget("#lovers")}
         aria-label="Scroll to the next section"
         className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 text-moon-silver/60 transition-colors hover:text-olympian-gold"
-        style={{ animation: reduced ? "none" : "gentle-bob 3s ease-in-out infinite" }}
+        style={{
+          animation: reduced ? "none" : "gentle-bob 3s ease-in-out infinite",
+        }}
       >
         <ChevronDown size={22} />
       </button>
