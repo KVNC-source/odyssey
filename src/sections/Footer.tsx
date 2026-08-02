@@ -87,7 +87,7 @@ export default function SiteFooter() {
           >
             If this is my Odyssey,
             <br />
-            then you will always been my Ithaca.
+            then you will always be my Ithaca.
           </motion.p>
         </div>
 
